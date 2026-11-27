@@ -99,15 +99,15 @@ Choose what the chart plots:
 
 Find a property of a PID:
 
-1. click the eye icon of the PID: all its properties open at once
-2. type in the search field to find one quickly, such as the timescale you know from your input file
+- click the eye icon of the PID: all its properties open at once
+- type in the search field to find one quickly, such as the timescale you know from your input file
 
 The Outputs tab lists the PIDs the filter produces, with the same statistics. Comparing the two tabs of one filter tells you whether data enters it, and whether it leaves it.
 
 See the properties of an output PID:
 
-1. click the edge that leaves the filter
-2. click the eye icon of the PID in the Inputs tab of the next filter
+- click the edge that leaves the filter
+- click the eye icon of the PID in the Inputs tab of the next filter
 
 # 5. Preview the video of a PID {:data-level="all"}
 
@@ -117,15 +117,15 @@ You can open a preview in any layout, including the **Default** one, from the fi
 
 Show the video of a PID from its filter:
 
-1. open the Inputs or Outputs tab of the filter
-2. click the camera icon of a video PID ![Camera icon](images/preview_icon.png){ style="height:1.8em; vertical-align:middle" }
+- open the Inputs or Outputs tab of the filter
+- click the camera icon of a video PID ![Camera icon](images/preview_icon.png){ style="height:1.8em; vertical-align:middle" }
 
 The video appears in the filter. The camera icon is shown only on the PIDs you can preview. Click it again to close the preview.
 
 Open a preview from the **Previews** widget:
 
-1. open **Layouts** and choose **Preview**
-2. click the eye icon of a PID under **Available**
+- open **Layouts** and choose **Preview**
+- click the eye icon of a PID under **Available**
 
 The filter opens in its own widget, on its Inputs or Outputs tab, with the video. The PID moves under **Active**.
 
@@ -149,8 +149,8 @@ The **System Logs** widget shows the corresponding messages.
 
 See more about one part of GPAC:
 
-1. open the gear icon of **System Logs**: every GPAC log tool is listed with its level
-2. raise only the tool you are investigating, for example **Media** to **Info**, and leave the others at **Warning**
+- open the gear icon of **System Logs**: every GPAC log tool is listed with its level
+- raise only the tool you are investigating, for example **Media** to **Info**, and leave the others at **Warning**
 
 The header then shows the active configuration, here `all@warning:media@info`.
 
@@ -168,11 +168,22 @@ The header then shows the active configuration, here `all@warning:media@info`.
 
 # 8. Keep your workspace {:data-level="all"}
 
-Keep a layout for the next investigation:
+Resize a widget:
 
-1. move, resize, close or reopen the widgets until the layout suits the investigation
-2. save it from **Layouts**
-3. restore it from **Layouts** the next time you monitor the same kind of pipeline
+- click the title bar of the widget: handles appear on its right edge, bottom edge and bottom-right corner
+- drag a handle
+
+Clicking inside the widget does not show the handles. Widening a widget narrows the widget on its right.
+
+Load a layout:
+
+- click **Layouts** in the header
+- click **Load** next to a default layout (**Default**, **Preview**, **Dashboard**) or one of your saved layouts
+
+Save the current layout:
+
+- type a name in **Layout name**
+- click **Save**
 
 <figure markdown="span">
   ![Saving and restoring a layout](images/layout.png)
@@ -223,9 +234,9 @@ Reach an exact time:
 
 Show only one period:
 
-1. click the time ruler under the seek bar: a red rectangle appears
-2. drag its edges to choose the period, or drag it to move it
-3. click **+** next to **Zoom**
+- click the time ruler under the seek bar: a red rectangle appears
+- drag its edges to choose the period, or drag it to move it
+- click **+** next to **Zoom**
 
 <figure markdown="span">
   ![The seek bar and the time ruler, with the red zoom rectangle](images/timeline_ruler.png)
