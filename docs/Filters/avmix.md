@@ -1100,6 +1100,9 @@ Options:
 <a id="ltimeout">__ltimeout__</a> (uint, default: _4000_): timeout in ms before restarting child processes  
 </div>  
 <div markdown class="option">  
+<a id="first_port">__first_port__</a> (uint, default: _0_): first port used to build tcp/tcpu endpoints for child processes, 0 for auto  
+</div>  
+<div markdown class="option">  
 <a id="maxdur">__maxdur__</a> (dbl, default: _0_): run for given seconds and exit, will not abort if 0 (used for live mode tests)  
 </div>  
 <div markdown class="option">  

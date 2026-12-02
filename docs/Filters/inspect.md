@@ -46,6 +46,7 @@ When the option is not present, all properties are dumped. Otherwise, only prope
 - crc: 32 bit CRC of packet  
 - lf or n: insert new line  
 - t: insert tab  
+- sp: insert space  
 - data: hex dump of packet (_big output!_) or as string if legal UTF-8  
 - lp: leading picture flag  
 - depo: depends on other packet flag  
