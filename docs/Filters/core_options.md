@@ -60,7 +60,13 @@
 <a id="old-arch">__-old-arch__</a>: enable compatibility with pre-filters versions of GPAC  
 </div>
 <div markdown class="option">
-<a id="ntp-shift">__-ntp-shift__</a> (int): shift NTP clock by given amount in seconds  
+<a id="ntp-shift">__-ntp-shift__</a> (int): shift NTP clock by given amount in milliseconds  
+</div>
+<div markdown class="option">
+<a id="clock-speed">__-clock-speed__</a> `1`: scale the GPAC clock (time since startup and sleeps) using given fraction, 1 being real time  
+</div>
+<div markdown class="option">
+<a id="scale-wallclock">__-scale-wallclock__</a>: scale the NTP and UTC clocks by -clock-speed  
 </div>
 <div markdown class="option">
 <a id="bs-cache-size">__-bs-cache-size__</a> (int, default: __512__): cache size for bitstream read and write from file (0 disable cache, slower IOs)  

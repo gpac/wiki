@@ -271,7 +271,7 @@ This will:
 <a id="mime">__mime__</a> (cstr): set mime type for graph resolution  
 </div>  
 <div markdown class="option">  
-<a id="quit">__quit__</a> (bool, default: _false_): exit server once all input PIDs are done and client disconnects (for test purposes)  
+<a id="quit">__quit__</a> (bool, default: _false_): exit server once all connections are closed (for test purposes)  
 </div>  
 <div markdown class="option">  
 <a id="post">__post__</a> (bool, default: _false_): use POST instead of PUT for uploading files  
