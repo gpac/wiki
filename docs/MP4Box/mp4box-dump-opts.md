@@ -202,6 +202,9 @@ Options:
 <a id="hash" data-level="basic">__-hash__</a>: generate SHA-1 Hash of the input file  
 </div>
 <div markdown class="option">
+<a id="hashx" data-level="basic">__-hashx__</a>: generate SHA-1 Hash of the input file according to OMA (P)DCF  
+</div>
+<div markdown class="option">
 <a id="comp" data-level="basic">__-comp__</a> (string): replace with compressed version all top level box types given as parameter, formatted as `orig_4cc_1=comp_4cc_1[,orig_4cc_2=comp_4cc_2]`  
 </div>
 <div markdown class="option">

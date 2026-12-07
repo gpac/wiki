@@ -60,7 +60,7 @@
 <a id="old-arch">__-old-arch__</a>: enable compatibility with pre-filters versions of GPAC  
 </div>
 <div markdown class="option">
-<a id="ntp-shift">__-ntp-shift__</a> (int): shift NTP clock by given amount in milliseconds  
+<a id="ntp-shift">__-ntp-shift__</a>: shift NTP and UTC clocks by given amount, in seconds (fraction accepted, negative values allowed)  
 </div>
 <div markdown class="option">
 <a id="clock-speed">__-clock-speed__</a> `1`: scale the GPAC clock (time since startup and sleeps) using given fraction, 1 being real time  
