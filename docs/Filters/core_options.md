@@ -187,7 +187,7 @@ This will use regular network interface and drop packets 100 to 119 on port 1234
 <a id="no-timeout">__-no-timeout__</a>: ignore HTTP 1.1 timeout in keep-alive  
 </div>
 <div markdown class="option">
-<a id="broken-cert">__-broken-cert__</a>: enable accepting broken SSL certificates  
+<a id="broken-cert">__-broken-cert__</a>: enable accepting broken SSL certificates (untrusted, expired, or not issued for the server name)  
 </div>
 <div markdown class="option">
 <a id="ca-bundle">__-ca-bundle__</a> (string): path to a custom CA certificates bundle file  
