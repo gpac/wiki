@@ -133,3 +133,8 @@
   {% endif %}
   {{ super() }}
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script type="module" src="{{ 'javascripts/main.js' | url }}"></script>
+{% endblock %}
