@@ -37,6 +37,7 @@
   position: relative;
   overflow: hidden;
   max-width: 0;
+  white-space: nowrap;
   opacity: 0;
   transition: max-width 0.3s ease, opacity 0.3s ease, margin-left 0.3s ease;
 }
