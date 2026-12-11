@@ -453,4 +453,7 @@ Whether the setting is applied or not depends on the graphics module and player 
 <div markdown class="option">  
 <a id="clipframe">__clipframe__</a> (bool, default: _false_): visual output is clipped to bounding rectangle  
 </div>  
+<div markdown class="option">  
+<a id="hide">__hide__</a> (bool, default: _false_): hide output window  
+</div>  
   

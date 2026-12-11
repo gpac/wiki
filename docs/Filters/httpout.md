@@ -167,6 +167,7 @@ gpac -i SOURCE -o http://targethost:8080/live.mpd:gpac:hmode=push
 ```
   
 In this example, the filter will send PUT methods to the server running on [port](#port) 8080 at `targethost` location (IP address or name).  
+With `cte=frag`, the first HTTP chunk of a media segment contains its segment header, then complete fragments are buffered and transmitted. This parameter does not control HTTP/2 or HTTP/3 framing, or chunk boundaries after an HTTP intermediary.  
     
 
 # HTTP server source  
@@ -324,8 +325,13 @@ This will:
 <a id="zmax">__zmax__</a> (uint, default: _50000_): maximum uncompressed size allowed for gzip or deflate compression for text files (only enabled if client indicates it), 0 will disable compression  
 </div>  
 <div markdown class="option">  
-<a id="cte">__cte__</a> (bool, default: _true_): use chunked transfer-encoding mode when possible  
+<a id="cte">__cte__</a> (enum, default: _true_): chunked transfer-encoding mode  
+
+- true: use chunked transfer-encoding when possible  
+- false: disable chunked transfer-encoding  
+- frag: in push mode, buffer complete live DASH MP4 fragments and send each as one HTTP/1.1 chunk  
 </div>  
+  
 <div markdown class="option">  
 <a id="maxs">__maxs__</a> (uint, default: _50M_): maximum upload size allowed in bytes  
 </div>  
